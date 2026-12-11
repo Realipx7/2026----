@@ -1,11 +1,44 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f3e8">
+  <title>午餐靈感所 — 今天吃什麼？</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="午餐靈感所首頁"><span class="brand-mark">午</span><span>午餐靈感所</span></a>
+      <div class="today"><span class="status-dot"></span><span id="today-label">一起決定今天的午餐</span></div>
+    </header>
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> LUNCH, SORTED.</p>
+        <h1>今天中午，<br><span>讓靈感帶路。</span></h1>
+        <p class="intro">選個口味，按下抽籤。今天的午餐，就這麼簡單。</p>
+        <div class="hero-note"><span class="note-icon">✳</span><span>好好吃飯，也是工作的一部分。</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="sunburst"></div><div class="art-card"><span class="art-spark">✳</span><span class="art-bowl">🍜</span><span class="art-leaf">✦</span></div><span class="art-caption">A little lunch joy</span></div>
     </section>
-
+    <section class="draw-panel" aria-labelledby="draw-heading">
+      <div class="panel-top"><div><p class="section-kicker">YOUR LUNCH, YOUR MOOD</p><h2 id="draw-heading">今天想吃哪一種？</h2></div><span class="step-label">01 <span>/ 02</span></span></div>
+      <div class="filters" role="group" aria-label="選擇午餐類型">
+        <button class="filter-chip active" type="button" data-filter="all" aria-pressed="true"><span>✳</span> 都可以</button>
+        <button class="filter-chip" type="button" data-filter="rice" aria-pressed="false"><span>◒</span> 米飯</button>
+        <button class="filter-chip" type="button" data-filter="noodle" aria-pressed="false"><span>〰</span> 麵食</button>
+        <button class="filter-chip" type="button" data-filter="light" aria-pressed="false"><span>✿</span> 清爽一點</button>
+        <button class="filter-chip" type="button" data-filter="comfort" aria-pressed="false"><span>♡</span> 犒賞自己</button>
+      </div>
+      <div class="draw-row"><div class="draw-hint"><span class="hint-mark">↗</span><span>選好心情了嗎？<br><b>剩下的交給運氣。</b></span></div><button id="draw-button" class="draw-button" type="button"><span>幫我決定</span><span class="button-arrow">↗</span></button></div>
+    </section>
     <section id="result" class="result-card" aria-live="polite" aria-atomic="true" hidden>
-      <div class="result-icon" id="result-icon">🍜</div>
-      <div class="result-copy"><p class="result-label">TODAY'S PICK</p><h2 id="result-name">日式咖哩飯</h2><p id="result-description">濃郁咖哩配上熱騰騰白飯，簡單又滿足。</p></div>
-      <button id="redraw-button" class="redraw-button" type="button" aria-label="再抽一次">再抽一次 <span>↻</span></button>
+      <div class="result-icon" id="result-icon">🍜</div><div class="result-copy"><p class="result-label">TODAY'S PICK</p><h2 id="result-name">日式咖哩飯</h2><p id="result-description">濃郁咖哩配上熱騰騰白飯，簡單又滿足。</p></div><button id="redraw-button" class="redraw-button" type="button" aria-label="再抽一次">再抽一次 <span>↻</span></button>
     </section>
-
     <footer><span>MADE FOR THE LUNCH IN-BETWEEN</span><span class="footer-right">少一點選擇困難，多一點午餐期待 <b>✳</b></span></footer>
   </main>
   <script src="app.js"></script>
